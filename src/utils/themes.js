@@ -1,0 +1,18 @@
+export const themes = [
+    { id: 'neon', name: 'Default Neon' },
+    { id: 'obsidian', name: 'Obsidian Neon' },
+    { id: 'aurora', name: 'Aurora Dark' },
+    { id: 'plasma', name: 'Plasma UI' },
+    { id: 'luminous', name: 'Luminous Night' },
+    { id: 'chrome', name: 'Chrome Neon' },
+    { id: 'cybergrid', name: 'CyberGrid' },
+    { id: 'quantum', name: 'Quantum UI' },
+    { id: 'matrix', name: 'Neon Matrix' },
+    { id: 'digital', name: 'Digital Pulse' },
+    { id: 'eclipse', name: 'Eclipse UI' },
+    { id: 'darknova', name: 'Dark Nova' },
+    { id: 'void', name: 'Void Light' },
+    { id: 'keyglow', name: 'KeyGlow' },
+    { id: 'neonkeys', name: 'Neon Keys' },
+    { id: 'pulsetype', name: 'PulseType' },
+];
